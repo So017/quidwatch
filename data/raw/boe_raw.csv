@@ -128,6 +128,7 @@ date,series_code,value,series_name
 2026-07-31,CFMZ6IQ,1.65,instant_access_deposit_rate
 2026-08-31,CFMZ6IQ,1.65,instant_access_deposit_rate
 2026-09-30,CFMZ6IQ,1.66,instant_access_deposit_rate
+2026-10-31,CFMZ6IQ,1.66,instant_access_deposit_rate
 2016-01-31,CFMZ6IW,1.44,time_deposit_rate
 2016-02-29,CFMZ6IW,1.44,time_deposit_rate
 2016-03-31,CFMZ6IW,1.42,time_deposit_rate
@@ -257,6 +258,7 @@ date,series_code,value,series_name
 2026-07-31,CFMZ6IW,3.39,time_deposit_rate
 2026-08-31,CFMZ6IW,3.41,time_deposit_rate
 2026-09-30,CFMZ6IW,3.44,time_deposit_rate
+2026-10-31,CFMZ6IW,3.47,time_deposit_rate
 1999-01-04,IUDBEDR,6.25,bank_rate
 1999-01-05,IUDBEDR,6.25,bank_rate
 1999-01-06,IUDBEDR,6.25,bank_rate
@@ -7304,6 +7306,11 @@ date,series_code,value,series_name
 2026-11-18,IUDBEDR,4.0,bank_rate
 2026-11-19,IUDBEDR,4.0,bank_rate
 2026-11-20,IUDBEDR,4.0,bank_rate
+2026-11-23,IUDBEDR,4.0,bank_rate
+2026-11-24,IUDBEDR,4.0,bank_rate
+2026-11-25,IUDBEDR,4.0,bank_rate
+2026-11-26,IUDBEDR,4.0,bank_rate
+2026-11-27,IUDBEDR,4.0,bank_rate
 2011-01-31,IUMB6VK,0.53,instant_access_quoted_rate
 2011-02-28,IUMB6VK,0.49,instant_access_quoted_rate
 2011-03-31,IUMB6VK,0.49,instant_access_quoted_rate
